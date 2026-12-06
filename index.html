@@ -458,9 +458,13 @@
     .soc .t { text-wrap: pretty; }
     .pages-head span + span { display: none; }
     .credits h3 { font-size: 28px; }
-    .row { flex-wrap: wrap; }
+    /* phones: the role always sits on the right; a long title wraps inside its own column instead */
+    .row { gap: 12px; }
     .row i { display: none; }
-    .row b { flex: 1 1 60%; }
+    .row b { flex: 1 1 auto; min-width: 0; font-size: 14.5px; line-height: 1.3; }
+    .row small { margin-top: 3px; }
+    .row small { font-size: 12px; }
+    .row > span { flex: 0 0 auto; margin-left: auto; text-align: right; font-size: 12.5px; }
     /* phones: the title runs bigger over two lines (Casting & / bookings) */
     .contact h2 { font-size: clamp(44px, 14vw, 64px); line-height: 1; white-space: normal; text-wrap: balance; }
     .trophy { grid-template-columns: minmax(0, 1fr); text-align: center; }
