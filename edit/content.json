@@ -1,0 +1,772 @@
+{
+  "version": 1,
+  "slots": {
+    "reel-1": {
+      "src": "assets/video/reel.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/reel-poster.jpg",
+        "srcset": []
+      },
+      "duration": 235,
+      "captions": {
+        "title": "Demo reel",
+        "type": "Every scene"
+      },
+      "link": null
+    },
+    "reel-2": {
+      "src": "assets/video/scene-dark-notes.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/scene-dark-notes-poster.jpg",
+        "srcset": []
+      },
+      "duration": 56,
+      "captions": {
+        "title": "Dark Notes",
+        "type": "ReelShort"
+      },
+      "link": null
+    },
+    "reel-3": {
+      "src": "assets/video/scene-lost-and-found.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/scene-lost-and-found-poster.jpg",
+        "srcset": []
+      },
+      "duration": 126,
+      "captions": {
+        "title": "Lost and Found",
+        "type": "Shortical · Lead"
+      },
+      "link": null
+    },
+    "reel-4": {
+      "src": "assets/video/scene-breaking-chains.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/scene-breaking-chains-poster.jpg",
+        "srcset": []
+      },
+      "duration": 20,
+      "captions": {
+        "title": "Breaking Chains",
+        "type": "Stardust TV"
+      },
+      "link": null
+    },
+    "reel-5": {
+      "src": "assets/video/clip.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/clip-poster.jpg",
+        "srcset": []
+      },
+      "duration": 20,
+      "captions": {
+        "title": "Beevis",
+        "type": "as Vanessa"
+      },
+      "link": null
+    },
+    "portrait-1": {
+      "src": "assets/hs/blue-blazer-800.webp",
+      "srcset": [],
+      "alt": "Arms crossed in a blue blazer",
+      "poster": null,
+      "captions": {
+        "plate": "The Executive"
+      },
+      "link": null
+    },
+    "portrait-2": {
+      "src": "assets/hs/leopard-close-800.webp",
+      "srcset": [],
+      "alt": "Close portrait with red lips and fur",
+      "poster": null,
+      "captions": {
+        "plate": "The Socialite"
+      },
+      "link": null
+    },
+    "portrait-3": {
+      "src": "assets/hs/blazer-800.webp",
+      "srcset": [],
+      "alt": "Headshot in a black blazer",
+      "poster": null,
+      "captions": {
+        "plate": "The Enigma"
+      },
+      "link": null
+    },
+    "portrait-4": {
+      "src": "assets/hs/window-800.webp",
+      "srcset": [],
+      "alt": "Headshot in an olive cardigan",
+      "poster": null,
+      "captions": {
+        "plate": "The Confidante"
+      },
+      "link": null
+    },
+    "portrait-5": {
+      "src": "assets/hs/blush-800.webp",
+      "srcset": [],
+      "alt": "Smiling in a white knit top on blush",
+      "poster": null,
+      "captions": {
+        "plate": "The Sweetheart"
+      },
+      "link": null
+    },
+    "headshot-1": {
+      "src": "assets/hs/red-lip-800.webp",
+      "srcset": [],
+      "alt": "Red lips, black top",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "headshot-2": {
+      "src": "assets/hs/leopard-full-800.webp",
+      "srcset": [],
+      "alt": "Leopard print dress, hand on hip",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "headshot-3": {
+      "src": "assets/hs/burgundy-800.webp",
+      "srcset": [],
+      "alt": "Burgundy cardigan on grey",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "headshot-4": {
+      "src": "assets/hs/black-suit-800.webp",
+      "srcset": [],
+      "alt": "Black suit, standing",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "headshot-5": {
+      "src": "assets/hs/teal-800.webp",
+      "srcset": [],
+      "alt": "Teal top, soft window light",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "headshot-6": {
+      "src": "assets/hs/navy-800.webp",
+      "srcset": [],
+      "alt": "Arms crossed in a navy blazer",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "headshot-7": {
+      "src": "assets/hs/leopard-800.webp",
+      "srcset": [],
+      "alt": "Leopard print and fur on black",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "headshot-8": {
+      "src": "assets/hs/zip-800.webp",
+      "srcset": [],
+      "alt": "Red lips and a black zip top on black",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "headshot-9": {
+      "src": "assets/hs/scarf-800.webp",
+      "srcset": [],
+      "alt": "Cream jacket and red silk scarf by a window",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "onset-1": {
+      "src": "assets/set/monitor-800.webp",
+      "srcset": [],
+      "alt": "On the monitor in white fur and pearls",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1076
+    },
+    "onset-2": {
+      "src": "assets/set/gowns-800.webp",
+      "srcset": [],
+      "alt": "Four gowns on set",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1117
+    },
+    "onset-3": {
+      "src": "assets/set/boom-800.webp",
+      "srcset": [],
+      "alt": "Rehearsing a scene under the boom",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 707
+    },
+    "onset-4": {
+      "src": "assets/set/gala-800.webp",
+      "srcset": [],
+      "alt": "Gold sequin gown at a gala scene",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 675,
+      "height": 1200
+    },
+    "onset-5": {
+      "src": "assets/set/white-suit-800.webp",
+      "srcset": [],
+      "alt": "White suit in a mansion entrance hall",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1095
+    },
+    "onset-6": {
+      "src": "assets/set/rig-800.webp",
+      "srcset": [],
+      "alt": "Waiting by the camera rig",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 649,
+      "height": 1200
+    },
+    "onset-7": {
+      "src": "assets/set/screen-800.webp",
+      "srcset": [],
+      "alt": "Chin on her hand, seen on the set monitor",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 665,
+      "height": 1200
+    },
+    "onset-8": {
+      "src": "assets/set/cast-800.webp",
+      "srcset": [],
+      "alt": "With the cast",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 718
+    },
+    "onset-9": {
+      "src": "assets/set/lilac-800.webp",
+      "srcset": [],
+      "alt": "Lilac lace and a gold necklace",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1166
+    },
+    "onset-10": {
+      "src": "assets/set/crew-800.webp",
+      "srcset": [],
+      "alt": "With the crew between takes",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1067
+    },
+    "onset-11": {
+      "src": "assets/set/podium-800.webp",
+      "srcset": [],
+      "alt": "At a graduation podium, camera rolling",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 985
+    },
+    "onset-12": {
+      "src": "assets/set/green-coat-800.webp",
+      "srcset": [],
+      "alt": "Olive top and pearls in a scene",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 675,
+      "height": 1200
+    },
+    "onset-13": {
+      "src": "assets/set/monitor-gowns-800.webp",
+      "srcset": [],
+      "alt": "A gala scene on the monitor",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 728
+    },
+    "onset-14": {
+      "src": "assets/set/white-dress-800.webp",
+      "srcset": [],
+      "alt": "White dress beside a co-star in a suit",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1066
+    },
+    "onset-15": {
+      "src": "assets/set/camera-800.webp",
+      "srcset": [],
+      "alt": "The camera on her in a living-room set",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 947
+    },
+    "onset-16": {
+      "src": "assets/set/collar-800.webp",
+      "srcset": [],
+      "alt": "White collar and pearl earrings",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 637,
+      "height": 1200
+    },
+    "onset-17": {
+      "src": "assets/set/gold-gown-800.webp",
+      "srcset": [],
+      "alt": "Champagne gown in a ballroom scene",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 675,
+      "height": 1200
+    },
+    "onset-18": {
+      "src": "assets/set/couch-800.webp",
+      "srcset": [],
+      "alt": "On a sofa with two co-stars",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 812
+    },
+    "onset-19": {
+      "src": "assets/set/tux-800.webp",
+      "srcset": [],
+      "alt": "With the cast in black tie",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 970
+    },
+    "onset-20": {
+      "src": "assets/set/armchair-800.webp",
+      "srcset": [],
+      "alt": "Leopard print dress in an armchair",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1030
+    },
+    "onset-21": {
+      "src": "assets/set/lilac-gown-800.webp",
+      "srcset": [],
+      "alt": "Lilac gown on a ballroom set",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 686,
+      "height": 1200
+    },
+    "onset-22": {
+      "src": "assets/set/scrubs-800.webp",
+      "srcset": [],
+      "alt": "In scrubs on a hospital set",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1058
+    },
+    "onset-23": {
+      "src": "assets/set/suit-800.webp",
+      "srcset": [],
+      "alt": "Navy suit and silk scarf on set",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 675,
+      "height": 1200
+    },
+    "onset-24": {
+      "src": "assets/set/office-800.webp",
+      "srcset": [],
+      "alt": "Black and white dress in an office set",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1120
+    },
+    "onset-25": {
+      "src": "assets/set/crew-selfie-800.webp",
+      "srcset": [],
+      "alt": "A selfie with the cast and crew",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1066
+    },
+    "onset-26": {
+      "src": "assets/set/dinner-800.webp",
+      "srcset": [],
+      "alt": "At a dinner table scene",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 675,
+      "height": 1200
+    },
+    "onset-27": {
+      "src": "assets/set/terrace-800.webp",
+      "srcset": [],
+      "alt": "Cameras rolling on a terrace",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1067
+    },
+    "onset-28": {
+      "src": "assets/set/pink-set-800.webp",
+      "srcset": [],
+      "alt": "Black and crystal dress on a pink set",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1067
+    },
+    "onset-29": {
+      "src": "assets/set/hospital-800.webp",
+      "srcset": [],
+      "alt": "Hospital bed scene with an oxygen mask",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 770,
+      "height": 1200
+    },
+    "onset-30": {
+      "src": "assets/set/car-800.webp",
+      "srcset": [],
+      "alt": "Fur and leopard in a convertible",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1058
+    },
+    "onset-31": {
+      "src": "assets/set/navy-scarf-800.webp",
+      "srcset": [],
+      "alt": "Navy suit and striped scarf on set",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 753,
+      "height": 1200
+    },
+    "onset-32": {
+      "src": "assets/set/leopard-coat-800.webp",
+      "srcset": [],
+      "alt": "Leopard and a grey blazer between scenes",
+      "poster": null,
+      "captions": {},
+      "link": null,
+      "width": 800,
+      "height": 1067
+    },
+    "feat-1": {
+      "src": "assets/featured/breaking-chains.webp",
+      "srcset": [],
+      "alt": "Breaking Chains for a New Life poster",
+      "poster": null,
+      "captions": {
+        "net": "Stardust TV",
+        "title": "Breaking Chains for a New Life",
+        "role": "Supporting lead"
+      },
+      "link": "https://www.imdb.com/title/tt36724648/"
+    },
+    "feat-2": {
+      "src": "assets/featured/dark-notes.webp",
+      "srcset": [],
+      "alt": "Dark Notes poster",
+      "poster": null,
+      "captions": {
+        "net": "ReelShort",
+        "title": "Dark Notes",
+        "role": "Supporting"
+      },
+      "link": "https://www.imdb.com/title/tt43318873/"
+    },
+    "feat-3": {
+      "src": "assets/featured/usher.webp",
+      "srcset": [],
+      "alt": "The Fall of the House of Usher poster",
+      "poster": null,
+      "captions": {
+        "net": "Netflix · Mike Flanagan",
+        "title": "The Fall of the House of Usher",
+        "role": "Co-star · Episode 1.06"
+      },
+      "link": "https://www.imdb.com/title/tt15567174/"
+    },
+    "feat-4": {
+      "src": "assets/featured/mafia-princess.webp",
+      "srcset": [],
+      "alt": "Mafia Princess Kicks Ass on Christmas poster",
+      "poster": null,
+      "captions": {
+        "net": "DramaWave",
+        "title": "Mafia Princess Kicks Ass on Christmas",
+        "role": "Supporting lead"
+      },
+      "link": "https://www.imdb.com/title/tt39297641/"
+    },
+    "feat-5": {
+      "src": "assets/featured/mr-mafia.webp",
+      "srcset": [],
+      "alt": "This Time I Choose Mr. Mafia poster",
+      "poster": null,
+      "captions": {
+        "net": "DramaWave",
+        "title": "This Time I Choose Mr. Mafia",
+        "role": "Supporting lead"
+      },
+      "link": "https://www.imdb.com/title/tt38839274/"
+    }
+  },
+  "credits": [
+    {
+      "heading": "Series",
+      "rows": [
+        {
+          "title": "Beevis",
+          "tag": "",
+          "hl": "",
+          "detail": "Casting · Blossom Social Casting",
+          "role": "Vanessa"
+        },
+        {
+          "title": "Lost and Found",
+          "tag": "",
+          "hl": "",
+          "detail": "Budou Films · Shortical",
+          "role": "Lead"
+        },
+        {
+          "title": "Black Ties and White Lies",
+          "tag": "",
+          "hl": "",
+          "detail": "Sparkland Pictures · ReelShort",
+          "role": "Supporting"
+        },
+        {
+          "title": "Dark Notes",
+          "tag": "",
+          "hl": "",
+          "detail": "RavenCrew Prod · ReelShort",
+          "role": "Supporting"
+        },
+        {
+          "title": "Wrongly Accused",
+          "tag": "",
+          "hl": "",
+          "detail": "United Ocean Prod · Dreami",
+          "role": "Supporting lead"
+        },
+        {
+          "title": "Mafia Princess Kicks Ass on Christmas",
+          "tag": "",
+          "hl": "",
+          "detail": "Raven Crew · DramaWave",
+          "role": "Supporting lead"
+        },
+        {
+          "title": "Engraved on Your Heart",
+          "tag": "",
+          "hl": "",
+          "detail": "United Ocean Prod · DramaBox",
+          "role": "Supporting lead"
+        },
+        {
+          "title": "Mommy Why Does Daddy Hate Me",
+          "tag": "",
+          "hl": "",
+          "detail": "Raven Crew Prod · DramaWave",
+          "role": "Supporting lead"
+        },
+        {
+          "title": "This Time I Choose Mr. Mafia",
+          "tag": "",
+          "hl": "",
+          "detail": "Raven Crew Prod · DramaWave",
+          "role": "Supporting lead"
+        },
+        {
+          "title": "Breaking Chains for a New Life",
+          "tag": "",
+          "hl": "",
+          "detail": "Section Cine · Stardust TV",
+          "role": "Supporting lead"
+        },
+        {
+          "title": "Oops I Love You",
+          "tag": "",
+          "hl": "",
+          "detail": "Raven Crew Prod · KalosTV",
+          "role": "Supporting"
+        }
+      ]
+    },
+    {
+      "heading": "Television",
+      "rows": [
+        {
+          "title": "The Fall of the House of Usher",
+          "tag": "",
+          "hl": "Netflix",
+          "detail": "Ep. 1.06 · Netflix · Mike Flanagan",
+          "role": "Co-star"
+        }
+      ]
+    },
+    {
+      "heading": "Film",
+      "rows": [
+        {
+          "title": "Subconscious",
+          "tag": "AMPIA winner",
+          "hl": "",
+          "detail": "Mere Image Films",
+          "role": "Lead"
+        },
+        {
+          "title": "Nana",
+          "tag": "",
+          "hl": "",
+          "detail": "Pietrobruno Productions",
+          "role": "Principal"
+        },
+        {
+          "title": "The Noise Upstairs",
+          "tag": "",
+          "hl": "",
+          "detail": "Aghast Productions",
+          "role": "Actor"
+        },
+        {
+          "title": "Final Act of Charity",
+          "tag": "",
+          "hl": "",
+          "detail": "Sandshark Valley Pictures",
+          "role": "Principal"
+        },
+        {
+          "title": "Unoriginal",
+          "tag": "",
+          "hl": "",
+          "detail": "Multimedia Com.",
+          "role": "Principal"
+        },
+        {
+          "title": "The Date",
+          "tag": "",
+          "hl": "",
+          "detail": "1504 Productions",
+          "role": "Principal"
+        },
+        {
+          "title": "Fantasyland Hotel",
+          "tag": "",
+          "hl": "",
+          "detail": "Frame 30",
+          "role": "Principal"
+        },
+        {
+          "title": "Canadian Dreams",
+          "tag": "",
+          "hl": "",
+          "detail": "Von Wolfgang / Schmidt",
+          "role": "Actor"
+        },
+        {
+          "title": "Mentors",
+          "tag": "",
+          "hl": "",
+          "detail": "Minds Eye Pictures",
+          "role": "Actor"
+        }
+      ]
+    },
+    {
+      "heading": "Commercial & industrial",
+      "rows": [
+        {
+          "title": "It's Good Business",
+          "tag": "",
+          "hl": "",
+          "detail": "Video Masters · training video",
+          "role": "Principal"
+        },
+        {
+          "title": "Shear Expressions",
+          "tag": "",
+          "hl": "",
+          "detail": "KRG Productions · infomercial",
+          "role": "Actor"
+        }
+      ]
+    },
+    {
+      "heading": "Theatre",
+      "rows": [
+        {
+          "title": "The Runner Stumbles",
+          "tag": "",
+          "hl": "",
+          "detail": "Off The Fence Theatre",
+          "role": "Principal"
+        }
+      ]
+    }
+  ]
+}

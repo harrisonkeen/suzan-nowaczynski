@@ -1,0 +1,742 @@
+{
+  "version": 1,
+  "clientNote": "The photo at the top of your page and the photo of you in the footer are custom-framed, so they aren't in the editor. If you'd like either changed, just let me know.",
+  "slots": [
+    {
+      "id": "reel-1",
+      "label": "Screening room clip 1",
+      "kind": "video",
+      "orientation": "landscape",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Clip title",
+          "max": 40
+        },
+        {
+          "id": "type",
+          "label": "Line under the title (role, platform…)",
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "reel-2",
+      "label": "Screening room clip 2",
+      "kind": "video",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Clip title",
+          "max": 40
+        },
+        {
+          "id": "type",
+          "label": "Line under the title (role, platform…)",
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "reel-3",
+      "label": "Screening room clip 3",
+      "kind": "video",
+      "orientation": "landscape",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Clip title",
+          "max": 40
+        },
+        {
+          "id": "type",
+          "label": "Line under the title (role, platform…)",
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "reel-4",
+      "label": "Screening room clip 4",
+      "kind": "video",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Clip title",
+          "max": 40
+        },
+        {
+          "id": "type",
+          "label": "Line under the title (role, platform…)",
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "reel-5",
+      "label": "Screening room clip 5",
+      "kind": "video",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Clip title",
+          "max": 40
+        },
+        {
+          "id": "type",
+          "label": "Line under the title (role, platform…)",
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "portrait-1",
+      "label": "Portrait 1 (arch)",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": [
+        {
+          "id": "plate",
+          "label": "Gold plate under the photo",
+          "max": 20
+        }
+      ]
+    },
+    {
+      "id": "portrait-2",
+      "label": "Portrait 2 (arch)",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": [
+        {
+          "id": "plate",
+          "label": "Gold plate under the photo",
+          "max": 20
+        }
+      ]
+    },
+    {
+      "id": "portrait-3",
+      "label": "Portrait 3 (arch)",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": [
+        {
+          "id": "plate",
+          "label": "Gold plate under the photo",
+          "max": 20
+        }
+      ]
+    },
+    {
+      "id": "portrait-4",
+      "label": "Portrait 4 (arch)",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": [
+        {
+          "id": "plate",
+          "label": "Gold plate under the photo",
+          "max": 20
+        }
+      ]
+    },
+    {
+      "id": "portrait-5",
+      "label": "Portrait 5 (arch)",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": [
+        {
+          "id": "plate",
+          "label": "Gold plate under the photo",
+          "max": 20
+        }
+      ]
+    },
+    {
+      "id": "headshot-1",
+      "label": "Headshot 1",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "headshot-2",
+      "label": "Headshot 2",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "headshot-3",
+      "label": "Headshot 3",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "headshot-4",
+      "label": "Headshot 4",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "headshot-5",
+      "label": "Headshot 5",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "headshot-6",
+      "label": "Headshot 6",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "headshot-7",
+      "label": "Headshot 7",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "headshot-8",
+      "label": "Headshot 8",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "headshot-9",
+      "label": "Headshot 9",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-1",
+      "label": "On set photo 1",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-2",
+      "label": "On set photo 2",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-3",
+      "label": "On set photo 3",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-4",
+      "label": "On set photo 4",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-5",
+      "label": "On set photo 5",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-6",
+      "label": "On set photo 6",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-7",
+      "label": "On set photo 7",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-8",
+      "label": "On set photo 8",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-9",
+      "label": "On set photo 9",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-10",
+      "label": "On set photo 10",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-11",
+      "label": "On set photo 11",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-12",
+      "label": "On set photo 12",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-13",
+      "label": "On set photo 13",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-14",
+      "label": "On set photo 14",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-15",
+      "label": "On set photo 15",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-16",
+      "label": "On set photo 16",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-17",
+      "label": "On set photo 17",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-18",
+      "label": "On set photo 18",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-19",
+      "label": "On set photo 19",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-20",
+      "label": "On set photo 20",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-21",
+      "label": "On set photo 21",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-22",
+      "label": "On set photo 22",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-23",
+      "label": "On set photo 23",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-24",
+      "label": "On set photo 24",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-25",
+      "label": "On set photo 25",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-26",
+      "label": "On set photo 26",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-27",
+      "label": "On set photo 27",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-28",
+      "label": "On set photo 28",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-29",
+      "label": "On set photo 29",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-30",
+      "label": "On set photo 30",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-31",
+      "label": "On set photo 31",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "onset-32",
+      "label": "On set photo 32",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        800
+      ],
+      "captions": []
+    },
+    {
+      "id": "feat-1",
+      "label": "Featured work poster 1",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "net",
+          "label": "Network or platform",
+          "max": 30
+        },
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 60
+        },
+        {
+          "id": "role",
+          "label": "Role",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "feat-2",
+      "label": "Featured work poster 2",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "net",
+          "label": "Network or platform",
+          "max": 30
+        },
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 60
+        },
+        {
+          "id": "role",
+          "label": "Role",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "feat-3",
+      "label": "Featured work poster 3",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "net",
+          "label": "Network or platform",
+          "max": 30
+        },
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 60
+        },
+        {
+          "id": "role",
+          "label": "Role",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "feat-4",
+      "label": "Featured work poster 4",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "net",
+          "label": "Network or platform",
+          "max": 30
+        },
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 60
+        },
+        {
+          "id": "role",
+          "label": "Role",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "feat-5",
+      "label": "Featured work poster 5",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "net",
+          "label": "Network or platform",
+          "max": 30
+        },
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 60
+        },
+        {
+          "id": "role",
+          "label": "Role",
+          "max": 40
+        }
+      ]
+    }
+  ],
+  "credits": {
+    "fields": [
+      {
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "id": "detail",
+        "label": "Production company · platform (small line)"
+      },
+      {
+        "id": "role",
+        "label": "Role"
+      },
+      {
+        "id": "tag",
+        "label": "Gold badge (optional, e.g. AMPIA winner)"
+      },
+      {
+        "id": "hl",
+        "label": "Emerald badge (optional, e.g. Netflix)"
+      }
+    ],
+    "heading": "<h3 class=\"credit-keep\">{heading}</h3>",
+    "row": "<div class=\"row\"><b>{title}{#tag}<span class=\"tag\">{tag}</span>{/tag}{#hl}<span class=\"tag em\">{hl}</span>{/hl}{#detail}<small>{detail}</small>{/detail}</b><i></i><span>{role}</span></div>",
+    "group": "{heading}\n          {first}{rest}",
+    "columns": null,
+    "column": null,
+    "joiner": "\n          ",
+    "rowJoiner": "\n          "
+  }
+}

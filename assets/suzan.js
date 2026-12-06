@@ -4,12 +4,15 @@
   const root = document.documentElement;
 
   // ---------- Player: [data-player] holds one <video>, a .play button and [role=tab] pickers.
-  // Each tab carries data-src, data-poster and data-ratio ("9 / 16"); the stage morphs to that shape. ----------
+  // Each tab carries src + poster (tagged by the client editor; older pages: data-src/data-poster) and data-ratio ("9 / 16");
+  // the stage morphs to that shape, then to the video's real shape once its metadata loads (an editor-swapped clip). ----------
   document.querySelectorAll('[data-player]').forEach(sec => {
     const video = sec.querySelector('video');
     const tabs = [...sec.querySelectorAll('[role="tab"]')];
     const now = sec.querySelector('[data-now]');
     const setRatio = tab => { const [w, h] = (tab.dataset.ratio || '16/9').split('/'); sec.style.setProperty('--rw', w); sec.style.setProperty('--rh', h); };
+    const srcOf = tab => tab.getAttribute('src') || tab.dataset.src, posterOf = tab => tab.getAttribute('poster') || tab.dataset.poster;
+    video.addEventListener('loadedmetadata', () => { if (video.videoWidth && video.videoHeight) { sec.style.setProperty('--rw', video.videoWidth); sec.style.setProperty('--rh', video.videoHeight); } });
     const start = () => { sec.classList.add('played'); video.controls = true; video.play().catch(() => {}); };
     sec.querySelector('.play')?.addEventListener('click', start);
     video.addEventListener('playing', () => sec.classList.add('playing'));
@@ -20,8 +23,8 @@
       setRatio(tab);
       sec.dataset.shape = tab.dataset.shape || '';
       if (now) now.textContent = tab.dataset.title || '';
-      if (video.getAttribute('src') !== tab.dataset.src) {
-        video.pause(); video.poster = tab.dataset.poster; video.src = tab.dataset.src;
+      if (video.getAttribute('src') !== srcOf(tab)) {
+        video.pause(); video.poster = posterOf(tab); video.src = srcOf(tab);
       }
       if (autoplay) start();
     };
@@ -66,7 +69,8 @@
     });
   }
 
-  // ---------- Lightbox: every button inside [data-gallery]; the full-size file is the img's data-full (or src) ----------
+  // ---------- Lightbox: every button inside [data-gallery]; the full-size file is the img's largest srcset entry (an
+  // editor-replaced photo), else data-full, else src ----------
   const frames = [...document.querySelectorAll('[data-gallery] button')];
   if (frames.length) {
     const box = document.createElement('dialog');
@@ -76,7 +80,8 @@
     document.body.append(box);
     const big = box.querySelector('img');
     let at = 0;
-    const show = n => { at = (n + frames.length) % frames.length; const img = frames[at].querySelector('img'); big.src = img.dataset.full || img.currentSrc || img.src; big.alt = img.alt; };
+    const largest = img => { let best = null, bw = 0; (img.getAttribute('srcset') || '').split(',').forEach(c => { const [u, w] = c.trim().split(/\s+/); if (u && parseInt(w) > bw) { bw = parseInt(w); best = u; } }); return best; };
+    const show = n => { at = (n + frames.length) % frames.length; const img = frames[at].querySelector('img'); big.src = largest(img) || img.dataset.full || img.currentSrc || img.src; big.alt = img.alt; };
     frames.forEach((f, n) => f.addEventListener('click', () => { show(n); box.showModal(); document.body.classList.add('locked'); }));
     box.addEventListener('close', () => document.body.classList.remove('locked'));
     box.querySelector('.lb-prev').addEventListener('click', () => show(at - 1));
