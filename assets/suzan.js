@@ -157,7 +157,9 @@
     if (!still) { const nw = narrow() ? .5 : 1;
       layers.map(el => [el, el.getBoundingClientRect()]).forEach(([el, r]) => {
         if (r.bottom < -400 || r.top > vh + 400) return;
-        const d = ((r.top + r.height / 2) - mid) * +el.dataset.depth * nw;
+        // data-depth-from="top": measured from where it sits on load, so a layer at the very top (the hero photo) starts
+        // flush instead of shifted (on phones the shorter photo began 5px down, a green strip above it)
+        const d = el.dataset.depthFrom === 'top' ? -scrollY * +el.dataset.depth * nw : ((r.top + r.height / 2) - mid) * +el.dataset.depth * nw;
         el.style.translate = el.dataset.axis === 'x' ? `${d.toFixed(1)}px 0` : `0 ${d.toFixed(1)}px`;
       }); }
     tracks.forEach(sec => {

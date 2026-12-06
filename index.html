@@ -334,6 +334,11 @@
   html.js .programme:not(.two) .cover .front { border-radius: 4px; }
   html.js .programme:not(.two) .cover .face { transition: opacity .9s ease 1s; }
   html.js .programme:not(.two).in .cover { transform: rotateY(-170deg); }
+  /* once open, the cover (an invisible, page-tall 3D layer) leaves the page: phone browsers flickered the paper
+     black/white behind their toolbars while it sat there during scrolling */
+  html.js .programme.opened { perspective: none; }
+  html.js .programme.opened .cover { display: none; }
+  html.js .programme.two.opened .pages { clip-path: none; }
 
   /* ================= Producer + bookings ================= */
   .finale { position: relative; padding: clamp(80px, 9vw, 120px) 0 calc(30px + env(safe-area-inset-bottom)); isolation: isolate; overflow: clip;
@@ -621,7 +626,7 @@
 </svg>
 
 <section class="hero" aria-label="Suzan Nowaczynski">
-  <div class="hero-photo" data-depth="-.1"><img src="assets/hs/hero-blazer-b-1600.webp" srcset="assets/hs/hero-blazer-b-800.webp 800w, assets/hs/hero-blazer-b-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 58vw" alt="Suzan Nowaczynski in a black blazer" width="1600" height="2400" fetchpriority="high"></div>
+  <div class="hero-photo" data-depth="-.1" data-depth-from="top"><img src="assets/hs/hero-blazer-b-1600.webp" srcset="assets/hs/hero-blazer-b-800.webp 800w, assets/hs/hero-blazer-b-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 58vw" alt="Suzan Nowaczynski in a black blazer" width="1600" height="2400" fetchpriority="high"></div>
   <div class="hero-dark" aria-hidden="true"></div>
   <div class="beam" aria-hidden="true"></div>
   <canvas class="haze" aria-hidden="true"></canvas>
@@ -1029,8 +1034,8 @@
   if (prog) {
     const sync = () => prog.classList.toggle('two', credits.style.getPropertyValue('--cols') === '2');
     new MutationObserver(sync).observe(credits, { attributes: true, attributeFilter: ['style'] }); sync();
-    if (still) prog.classList.add('in');
-    else { const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { prog.classList.add('in'); io.disconnect(); } }, { rootMargin: innerWidth <= 760 ? '0px 0px -48% 0px' : '0px 0px -35% 0px' }); io.observe(prog); }
+    if (still) prog.classList.add('in', 'opened');
+    else { const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { prog.classList.add('in'); setTimeout(() => prog.classList.add('opened'), 3200); io.disconnect(); } }, { rootMargin: innerWidth <= 760 ? '0px 0px -48% 0px' : '0px 0px -35% 0px' }); io.observe(prog); }
   }
 })();
 </script>
